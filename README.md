@@ -4,7 +4,7 @@ Welcome to the central hub for **kOnshu**, a collection of innovative web projec
 
 ## 🚀 Explore Our Projects
 
-- **[konshu.xyz](https://konshu.in/projects/konshu-xyz.html)** - Creative experiments and digital playgrounds.
+- **[xyz.konshu.in](https://xyz.konshu.in)** - Creative experiments and digital playgrounds.
 - **[kcode.konshu.in](https://kcode.konshu.in)** - Tech tutorials, code snippets, and development resources.
 - **[karan.konshu.in](https://karan.konshu.in)** - Personal portfolio and professional showcase.
 - **[plant.konshu.in](https://plant.konshu.in)** - Specialized niche project (Beta).
@@ -33,7 +33,7 @@ C:\projects\kOnshu_in\konshu.s\
 ├── terms.html        # Terms of Service page
 ├── styles.css        # Global design system & responsiveness
 ├── README.md         # Project documentation
-└── assets/           # Project logos and images (k-log, konshu.xyz, etc.)
+└── assets/           # Project logos and images (k-log, xyz.konshu.in, etc.)
 ```
 
 ## 🤝 Contributing
