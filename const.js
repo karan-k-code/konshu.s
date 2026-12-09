@@ -1,6 +1,7 @@
 // develaper details and soicals media links
 const developerDetails = {
   full_name: "karan kumar",
+  url: "https://karan.konshu.in",
   email: "kitmoindia@gmail.com",
   instagram: "https://instagram.com/karan_k_code",
   github: "https://github.com/karan-k-code",
@@ -25,7 +26,7 @@ const toolsCli = {
 };
 
 const konshu_xyz = {
-  url: "",
+  url: "https://xyz.konshu.in",
   instagram: "https://instagram.com/konshu.xyz",
   github: developerDetails.github,
   LinkedIn: developerDetails.LinkedIn,
@@ -44,10 +45,8 @@ const konshu_in = {
   instagram: "https://instagram.com/konshu.in",
   github: developerDetails.github,
   LinkedIn: developerDetails.LinkedIn,
-  x: developerDetails.x,
-  email: developerDetails.email,
+  x: "https://x.com/konshuin",
+  email: "https://konshu.in@gmail.com",
 };
 
-// upadata
-
-// fueture
+export { kcode, toolsCli, konshu_xyz, plant, konshu_in, developerDetails };

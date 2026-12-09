@@ -1,3 +1,12 @@
+import {
+  kcode,
+  toolsCli,
+  konshu_xyz,
+  plant,
+  konshu_in,
+  developerDetails,
+} from "./const.js";
+
 document.getElementById("year").textContent = new Date().getFullYear();
 
 // Carousel Scroll Handlers with Premium Cumulative Inertia & Custom Easing
@@ -123,3 +132,26 @@ document.querySelectorAll(".card_web").forEach((card) => {
     }
   });
 });
+
+// nav and footer links
+
+// link update
+const updateLinks = (className, url) => {
+  const link = document.getElementsByClassName(className);
+
+  for (let i = 0; i < link.length; i++) {
+    link[i].href = url;
+  }
+};
+
+updateLinks("kcode-link", kcode.url);
+updateLinks("tools-cli-link", toolsCli.url);
+updateLinks("plant-link", plant.url);
+updateLinks("xyz-konshu-link", konshu_xyz.url);
+
+// social media links
+updateLinks("x-link", konshu_in.x);
+updateLinks("linkedin-link", konshu_in.LinkedIn);
+updateLinks("instagram-link", konshu_in.instagram);
+
+updateLinks("developer-link", developerDetails.url);

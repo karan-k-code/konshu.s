@@ -61,12 +61,20 @@
         "browserRequirements": "Requires JavaScript, WebGL, Web Audio API.",
         "author": {
           "@type": "Person",
-          "name": "Karan"
+          "name": "Karan",
+          "url": "https://karan.konshu.in",
+          "github": "https://github.com/karan-k-code",
+          "linkedin": "https://www.linkedin.com/in/karan-kcode/",
+          "twitter": "https://twitter.com/karan_k_code",
+          "instagram": "https://www.instagram.com/karan_k_code/"
         }
       }
     </script>
 
-    <link rel="icon" href="../k_logo.webp" type="image/x-icon" />
+    <script type="module" src="../const.js"></script>
+    <script type="module" src="../script.js"></script>
+
+    <link rel="icon" href="../k_logo.svg" type="image/svg+xml" />
 
     <link
       href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap"
@@ -85,7 +93,7 @@
       <div class="container nav-container">
         <a href="../index.html" class="logo" aria-label="kOnshu Home">
           <div class="logo-badge">
-            <img src="../k_logo.webp" alt="kOnshu Logo" />
+            <img src="../k_logo.svg" alt="kOnshu Logo" />
           </div>
           <span>kOnshu</span>
         </a>
@@ -100,20 +108,18 @@
             <li><a href="../index.html#faq" class="nav-link">FAQ</a></li>
             <li>
               <a
-                href="https://x.com/karan_k_code"
+                class="nav-link x-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="nav-link"
                 >Socials</a
               >
             </li>
             <li>
               <a
-                href="https://karan.konshu.in"
+                class="nav-btn developer-link"
                 target="_blank"
                 rel="noopener noreferrer"
-                class="nav-btn"
-                >Portfolio</a
+                >Developer</a
               >
             </li>
           </ul>
@@ -441,7 +447,7 @@
           <div class="footer-brand">
             <a href="../index.html" class="logo" aria-label="kOnshu Home">
               <div class="logo-badge">
-                <img src="../k_logo.webp" alt="kOnshu Logo" />
+                <img src="../k_logo.svg" alt="kOnshu Logo" />
               </div>
               <span>kOnshu</span>
             </a>
@@ -453,33 +459,27 @@
           <div class="footer-links-group">
             <span class="footer-links-title">Ecosystem</span>
             <ul class="footer-links">
-              <!-- <li>
-                <a
-                  href="https://konshu.xyz"
-                  target="_blank"
-                  rel="noopener noreferrer"
-                  >konshu.xyz</a
-                >
-              </li> -->
               <li>
                 <a
-                  href="https://kcode.konshu.in"
+                  class="xyz-konshu-link"
                   target="_blank"
                   rel="noopener noreferrer"
+                  >xyz.konshu.in</a
+                >
+              </li>
+              <li>
+                <a class="kcode-link" target="_blank" rel="noopener noreferrer"
                   >kcode.konshu.in</a
                 >
               </li>
               <li>
-                <a
-                  href="https://plant.konshu.in"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <a class="plant-link" target="_blank" rel="noopener noreferrer"
                   >plant.konshu.in</a
                 >
               </li>
               <li>
                 <a
-                  href="https://tools-cli.konshu.in"
+                  class="tools-cli-link"
                   target="_blank"
                   rel="noopener noreferrer"
                   >tools-cli.konshu.in</a
@@ -493,16 +493,13 @@
               <li><a href="../privacy.html">Privacy Policy</a></li>
               <li><a href="../terms.html">Terms of Service</a></li>
               <li>
-                <a
-                  href="https://x.com/karan_k_code"
-                  target="_blank"
-                  rel="noopener noreferrer"
+                <a class="x-link" target="_blank" rel="noopener noreferrer"
                   >Follow on X</a
                 >
               </li>
               <li>
                 <a
-                  href="https://www.linkedin.com/in/karan-k-code"
+                  class="linkedin-link"
                   target="_blank"
                   rel="noopener noreferrer"
                   >Connect on LinkedIn</a
@@ -517,8 +514,7 @@
           >
           <div class="socials" aria-label="Social links">
             <a
-              class="iconbtn"
-              href="https://x.com/karan_k_code"
+              class="iconbtn x-link"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Follow on X"
@@ -536,8 +532,7 @@
               </svg>
             </a>
             <a
-              class="iconbtn"
-              href="https://instagram.com/konshu.in"
+              class="iconbtn instagram-link"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Follow on Instagram"
@@ -555,8 +550,7 @@
               </svg>
             </a>
             <a
-              class="iconbtn"
-              href="https://www.linkedin.com/in/karan-k-code"
+              class="iconbtn linkedin-link"
               target="_blank"
               rel="noopener noreferrer"
               aria-label="Connect on LinkedIn"
@@ -577,9 +571,5 @@
         </div>
       </div>
     </footer>
-
-    <script>
-      document.getElementById("year").textContent = new Date().getFullYear();
-    </script>
   </body>
 </html>

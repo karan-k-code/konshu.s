@@ -220,10 +220,7 @@ header.nav-header {
   align-items: center;
   justify-content: center;
   border-radius: 8px;
-  /* background: var(--brand-gradient); */
-  /* background: rgba(169, 214, 235, 0.877); */
   padding: 2px;
-  /* box-shadow: 0 4px 12px rgba(14, 165, 233, 0.25); */
 }
 
 .logo-badge img {
@@ -413,6 +410,7 @@ header:not(.nav-header) {
 }
 
 .btn-primary {
+  transition: all ease-in-out 0.3s;
   background: #ffffff;
   color: #09090b;
   border: 1px solid #ffffff;
@@ -439,13 +437,15 @@ header:not(.nav-header) {
     rgba(255, 255, 255, 0.2),
     transparent
   );
-  transform: translateX(-100%);
+  /* transform: translateX(-100%); */
+  overflow: hidden;
   transition: transform 0.6s cubic-bezier(0.16, 1, 0.3, 1);
 }
 
 .btn-primary:hover::after,
 .nav-btn:hover::after {
   transform: translateX(100%);
+  opacity: 0;
 }
 
 .btn-primary:hover {
